@@ -1,4 +1,4 @@
-The registry process is one of the more complicated parts of the mod. Let's walk through it!
+The automated registry process is one of the more complicated parts of the mod. Let's walk through it!
 ## Material definitions
 Materials are defined through a series of parameters. In [MaterialDef.java](https://github.com/CreateTechified/TechifiedOres/blob/main/src/main/java/io/github/createtechified/techifiedores/utils/MaterialDef.java), you can find all of these parameters. The actual materials are defined in [ModMaterials.java](https://github.com/CreateTechified/TechifiedOres/blob/main/src/main/java/io/github/createtechified/techifiedores/registry/ModMaterials.java), using the format shown here:
 ```
