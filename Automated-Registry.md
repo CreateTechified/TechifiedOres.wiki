@@ -2,7 +2,7 @@ The automated registry process is one of the more complicated parts of the mod. 
 ## Material definitions
 Materials are defined through a series of parameters. In [MaterialDef.java](https://github.com/CreateTechified/TechifiedOres/blob/main/src/main/java/io/github/createtechified/techifiedores/utils/MaterialDef.java), you can find all of these parameters. The actual materials are defined in [ModMaterials.java](https://github.com/CreateTechified/TechifiedOres/blob/main/src/main/java/io/github/createtechified/techifiedores/registry/ModMaterials.java), using the format shown here:
 ```
-        MaterialDef.of("<Name of material>", 0x<Hex code of material>, <Pickaxe type, explained in MaterialDef. It's an int, btw.>, <Material set. Currently this doesnt do anything, so just put 'metallic'.>).<any and all parameters>;
+        MaterialDef.of("<Name of material>", 0x<Hex code of material>, <Pickaxe type, explained in MaterialDef. It's an int, btw.>, "<Material set. Currently this doesnt do anything, so just put 'metallic'.>").<any and all parameters>;
 ```
 So, a fully functioning material definition looks like this.
 ```java
