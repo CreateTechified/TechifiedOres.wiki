@@ -1,0 +1,1 @@
+Wiki home: https://github.com/CreateTechified/TechifiedOres/wiki
