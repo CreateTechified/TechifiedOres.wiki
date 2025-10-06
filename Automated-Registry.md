@@ -6,7 +6,7 @@ Materials are defined through a series of parameters. In [MaterialDef.java](http
 ```
 So, a fully functioning material definition looks like this.
 ```java
-        MaterialDef.of("zinc", 0xC2E6D5, 1, metallic)
+        MaterialDef.of("zinc", 0xC2E6D5, 1, "metallic")
             .noGemstone()
             .noNetherOre()
             .noEndOre(),
